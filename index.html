@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Favorite Midwife</title>
+<style>
+body{
+  font-family:Arial, sans-serif;
+  margin:0; padding:0;
+  background:linear-gradient(rgba(255,240,245,0.6),rgba(255,220,230,0.6)),
+             url('midwife.jpg') center/cover fixed;
+  animation: fadeBg 3s ease-in-out;
+}
+@keyframes fadeBg{from{opacity:0;}to{opacity:1;}}
+
+header{
+  padding:80px 20px;
+  text-align:center;
+  color:white;
+  background:linear-gradient(135deg,#ff8fab,#ffb3c6);
+  perspective:800px;
+  position:relative;
+  overflow:hidden;
+}
+.header-title{
+  font-size:48px;
+  font-weight:bold;
+  text-decoration:none;
+  color:white;
+  display:inline-block;
+  transform:rotateX(25deg);
+  animation: dropIn 1.2s ease-out forwards, breathe 4s infinite ease-in-out;
+}
+@keyframes dropIn{0%{opacity:0;transform:translateY(-80px) rotateX(70deg);}100%{opacity:1;transform:translateY(0) rotateX(0deg);}}
+@keyframes breathe{0%,100%{transform:scale(1);}50%{transform:scale(1.03);}}
+
+/* watermark */
+header::after{
+  content:"YOUR FAVORITE MIDWIFE";
+  position:absolute;
+  bottom:10px; right:10px;
+  font-size:90px;
+  opacity:0.08;
+  color:white;
+  transform:rotate(-15deg);
+}
+
+.menu-btn{
+  position:absolute;
+  top:20px; right:20px;
+  font-size:30px;
+  cursor:pointer;
+  animation: floatBtn 3s infinite ease-in-out;
+}
+@keyframes floatBtn{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
+
+/* sections */
+section{
+  padding:50px 20px;
+  animation: fadeUp 1.2s ease-out;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+/* testimonials */
+.testimonial-card{
+  background:rgba(255,255,255,0.7);
+  backdrop-filter: blur(7px);
+  padding:20px;
+  margin:15px 0;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  font-size:15px;
+  animation: cardPulse 5s infinite ease-in-out;
+}
+@keyframes cardPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.02);}}
+
+/* footer */
+footer{
+  background:#d6336c;
+  color:white;
+  text-align:center;
+  padding:30px;
+  font-size:16px;
+  animation: fadeUp 1.5s ease-out;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="header-title">YOUR FAVORITE MIDWIFE</a>
+  <div class="menu-btn">☰</div>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Welcome to Your Favorite Midwife. I provide personalized care and support for mothers during pregnancy, labor, and postpartum.</p>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<ul>
+<li>Prenatal Care</li>
+<li>Labor Support</li>
+<li>Postpartum Care</li>
+<li>Breastfeeding Guidance</li>
+</ul>
+</section>
+
+<section id="testimonials">
+<h2>Testimonials</h2>
+<div class="testimonial-card">
+"She supported me throughout my delivery. Highly recommended!"
+<div class="client-name">– Sarah Mensah</div>
+</div>
+
+<div class="testimonial-card">
+"The best midwife I’ve ever worked with. Very patient and skilled."
+<div class="client-name">– Abigail Owusu</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: officialasantewaa@gmail.com</p>
+<p>Phone: (+233) 24 512 0739</p>
+</section>
+
+<footer>
+© 2025 Your Favorite Midwife. All Rights Reserved.<br>
+Office Location: Savior Hospital, Osiem – Ghana
+</footer>
+
+</body>
+</html>
